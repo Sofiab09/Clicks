@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  background-color: white;
+  font-family: sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.panel {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.puntaje {
+  background-color: rgb(189, 30, 30);
+  padding: 10px 20px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.botones button {
+  background: linear-gradient(135deg, #e2332d, #e000cd);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#three-container {
+  width: 1000px;
+  height: 700px;
+  margin-top: 30px;
+  background-color: #fff;
+  border: 2px solid #880e0e;
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
